@@ -1,0 +1,6 @@
+{
+  "name": "M2M Skill Factory",
+  "description": "Portable agent workspace, reference repository registry, and skill authoring system for M2M Studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

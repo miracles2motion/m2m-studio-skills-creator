@@ -1,0 +1,20 @@
+{
+  "schemaVersion": "1.0.0",
+  "engineVersion": "v0.09.88",
+  "skills": [
+    {
+      "id": "liquid-in-glass-optics",
+      "name": "Refracted Liquid-in-Glass Cinema",
+      "version": "2.2.0",
+      "category": "Optics & Glass",
+      "supportedDimensions": ["2d", "2d+3d"],
+      "defaultDimension": "2d+3d",
+      "formatScope": "adaptive",
+      "luminancePolicy": "dual-mode",
+      "supportedLuminance": ["daylight", "dark"],
+      "defaultLuminance": "daylight",
+      "manifestPath": "skill-factory/skills/liquid-in-glass-optics/manifest.json",
+      "skillPath": "skill-factory/skills/liquid-in-glass-optics/SKILL.md"
+    }
+  ]
+}

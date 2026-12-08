@@ -1,0 +1,133 @@
+{
+  "schemaVersion": "1.0.0",
+  "description": "Living registry of GitHub reference repositories used by the M2M Studio Skill Factory. Whenever a user provides a new repo URL for a skill, agents MUST inspect it and append a new entry here AND to repo-distillation.md.",
+  "repos": [
+    {
+      "id": "bilalgursen-liquid-glass",
+      "name": "bilalgursen/liquid-glass",
+      "url": "https://github.com/bilalgursen/liquid-glass",
+      "addedDate": "2026-12-06",
+      "source": "seed",
+      "domains": ["optics", "shaders", "liquid-glass", "spring-physics", "backgrounds"],
+      "corePrinciples": [
+        "Real liquid glass is a physical refracting WebGL lens (Snell's Law IOR bending), NOT flat CSS frosted blur.",
+        "Chromatic aberration (RGB dispersion) along curved lens bevels while keeping the optical center clear and legible.",
+        "Grazing-angle Fresnel rim reflectance + directional specular highlights that react dynamically to motion.",
+        "Refraction is invisible over a flat void—glass requires crisp, high-contrast structured light and geometry behind it to bend.",
+        "Spring-based settling physics with zero rubbery cartoon bounce."
+      ],
+      "m2mTranslations": [
+        "Use structured backdrops behind glass (threeWorld: architecturalSunlitBlinds / orbitalRings3D; grid: concentricArcs / swissHairlineGrid; shader: waterCaustics / flutedGlassRefraction).",
+        "Build true liquid-inside-glass via Group3D (deforming glossyVinylToy/brushedMetal liquid cores enclosed inside an outer fresnelGlass capsule with transmission >= 0.9 and renderOrder above cores, plus radialArray orbiting glass droplets).",
+        "Pair unobstructed ShaderStage3D (liquidGlass, sdfMetaballs, causticsField, or custom GLSL) with razor-sharp zero-blur typography (dof: 0, bloom: 0, shutterBlur: false)."
+      ]
+    },
+    {
+      "id": "sickn33-agentic-awesome-skills",
+      "name": "sickn33/agentic-awesome-skills",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "addedDate": "2026-12-06",
+      "source": "seed",
+      "domains": ["skill-architecture", "catalog", "pre-flight-planning", "portability"],
+      "corePrinciples": [
+        "Portable, self-contained SKILL.md playbooks discoverable across any agent runtime (Claude Code, Codex, Cursor, Gemini, ChatGPT).",
+        "Indexed skill catalog + stack validation + mandatory preview/execution plan before modifying outputs.",
+        "Modular bundles combining core workflow skills with domain-specific specialty skills."
+      ],
+      "m2mTranslations": [
+        "Maintain machine-readable index.json + per-skill manifest.json alongside each SKILL.md.",
+        "Require a Phase 1 Storyboard/Treatment preview plan before compiling MotionDoc JSON.",
+        "Keep every skill cleanly decoupled from engine/llms-full.txt so skills compose with any manual version."
+      ]
+    },
+    {
+      "id": "mengto-skills",
+      "name": "MengTo/Skills",
+      "url": "https://github.com/MengTo/Skills",
+      "addedDate": "2026-12-06",
+      "source": "seed",
+      "domains": ["design-engineering", "threejs", "shaders", "particles", "lighting"],
+      "corePrinciples": [
+        "Real craft comes from concrete WebGL/Three.js shaders, particle depth, layered lighting, and visual-first design verification rather than generic component templates.",
+        "Explicitly pair lighting rigs, atmospheric depth, and micro-motion curves to create bespoke visual worlds.",
+        "Visual-reference-first workflow: anchor the aesthetic visually before compiling structure."
+      ],
+      "m2mTranslations": [
+        "Use M2M's full spatial toolkit deliberately: lightingRig (macroKeyLight, softboxCyclorama, neonEdge), floorReflection, VoxelSwarm3D dot point clouds with depthFade/pointFresnelBoost, ShaderStage3D, and custom surfaceRelief/deform3d.",
+        "Avoid falling back to flat boxed cards when real procedural 3D, shaders, or backlit materialStock grounds express the concept better."
+      ]
+    },
+    {
+      "id": "leonxlnx-taste-skill",
+      "name": "Leonxlnx/taste-skill",
+      "url": "https://github.com/Leonxlnx/taste-skill",
+      "addedDate": "2026-12-06",
+      "source": "seed",
+      "domains": ["anti-slop", "taste-dials", "layout-discipline", "restraint"],
+      "corePrinciples": [
+        "Kill AI design tropes explicitly by name (generic purple gradients, rows of identical cards, centered totem poles, cliché filler copy).",
+        "Quantify aesthetic calibration via explicit 1–10 Taste Dials (visual density, motion intensity, composition variance).",
+        "Enforce strict layout invariants: never leave an empty dead ground, maintain equal structural margins, one clear hero focal zone per frame, and match effect intensity to subject matter."
+      ],
+      "m2mTranslations": [
+        "Include 4 explicit 1–10 Taste Dials in every skill header (VISUAL_DENSITY, MOTION_INTENSITY, OPTICAL_DEPTH, COMPOSITION_VARIANCE).",
+        "Write concrete, style-specific Anti-Slop Ban Lists naming exact forbidden M2M enums, presets, and layout traps.",
+        "Ban generic centered 3-row stacks and keep >=35–45% deliberate breathing room with strong typographic scale contrast."
+      ]
+    },
+    {
+      "id": "lemomo-ai-lemo-opuscar",
+      "name": "lemomo-ai/lemo-opuscar",
+      "url": "https://github.com/lemomo-ai/lemo-opuscar",
+      "addedDate": "2026-12-06",
+      "source": "seed",
+      "domains": ["film-direction", "style-architecture", "storyboard", "cinematography"],
+      "corePrinciples": [
+        "Clean 3-file separation of film craft: STYLE (visual/auditory world invariants), DIRECTOR (story arc, shot progression, camera framing, emotional rhythm), and TECHNIQUE (engine rendering & audio execution).",
+        "Mandatory Storyboard approval checkpoint before generating final film code.",
+        "Rich gallery of radically distinct visual worlds (printmaking, watercolor, architectural briefings, glass/optics, tactile craft) where every style defines surface, sound, and camera behavior coherently."
+      ],
+      "m2mTranslations": [
+        "Organize every M2M Taste Skill into PART A (STYLE), PART B (DIRECTOR), PART C (TECHNIQUE), PART D (2-Phase Storyboard Gate), and PART E (Golden Beats).",
+        "Pair every visual aesthetic with matched audio (soundPack, musicBed, voiceStyle, beatTransitionStyle) and motivated camera progression."
+      ]
+    },
+    {
+      "id": "manimcommunity-manim",
+      "name": "ManimCommunity/manim",
+      "url": "https://github.com/ManimCommunity/manim",
+      "addedDate": "2026-12-06",
+      "source": "seed",
+      "domains": ["mathematical-animation", "choreography", "morphing", "timing-curves"],
+      "corePrinciples": [
+        "Transform / ReplacementTransform: objects persist and physically transform into the next concept instead of cutting to disconnected slides.",
+        "LaggedStart with lag_ratio: multi-element groups enter as unified mathematical waves with constant proportional stagger rather than arbitrary delays.",
+        "rate_functions: deliberate acceleration/deceleration curves (smooth S-curve for fluid transitions, ease_out_cubic for crisp landings) give geometry physical weight.",
+        "Visual proof over text walls: curves, axes, phase alignment, and geometric transformations carry the intellectual argument."
+      ],
+      "m2mTranslations": [
+        "Carry 2–3 persistent morphId threads across consecutive beats using magicMoveMorph / softScaleThrough.",
+        "Use pathMorph (morphProgress keyframes) + vectorTrimEnd draw-ons + states pivots to transform visuals mid-beat.",
+        "Compute LaggedStart inSec offsets with constant lag_ratio (0.18–0.25) and pair crisp arrival easingBezier ([0.16,1,0.3,1]) with Manim smooth glide keyframes (bezier: [0.45,0,0.55,1])."
+      ]
+    },
+    {
+      "id": "vincentwei1021-video-shotcraft",
+      "name": "Vincentwei1021/video-shotcraft",
+      "url": "https://github.com/Vincentwei1021/video-shotcraft",
+      "addedDate": "2026-12-06",
+      "source": "seed",
+      "domains": ["shot-recipes", "2.5d-camera", "beat-sync", "pacing"],
+      "corePrinciples": [
+        "Modular Shot Recipe Cards: pre-engineered shot blueprints (framing, camera move, timing structure, common pitfalls) eliminate AI guesswork and repetitive layouts.",
+        "2.5D layered spatial camera paths (multi-stop pans, zooms, subtle Y-rotations) turn flat compositions into living cinema.",
+        "Musical beat-grid synchronization: align cuts, pulses, and micro-hits to BPM and audio transients."
+      ],
+      "m2mTranslations": [
+        "Embed 4–5 named Shot Recipe Cards inside Part C of every skill (never repeat the same shot card consecutively).",
+        "Use camera.camera2dPath (multi-stop zoom/pan/rotYDeg) or camera.splinePoints for choreographed camera storytelling.",
+        "Pair audio.bpm with audioReactive (transient/bass) and materialGraph (beat/bar pulses) while keeping total duration completely unrestricted."
+      ]
+    }
+  ]
+}
